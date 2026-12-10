@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0050-powx-n) |
+| [0189-rotate-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0233-number-of-digit-one) |
 ## Recursion
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0189-rotate-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0189-rotate-array) |
 | [1480-running-sum-of-1d-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
 |  |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0189-rotate-array) |
 ## Sorting
 |  |
 | ------- |
