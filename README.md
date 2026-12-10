@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0007-reverse-integer) |
 | [0050-powx-n](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0050-powx-n) |
+| [0172-factorial-trailing-zeroes](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0231-power-of-two) |
 | [0233-number-of-digit-one](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0233-number-of-digit-one) |
