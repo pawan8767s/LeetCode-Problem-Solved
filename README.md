@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0189-rotate-array) |
+| [0729-my-calendar-i](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0729-my-calendar-i) |
 | [0867-transpose-matrix](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0867-transpose-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
@@ -76,10 +77,23 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0729-my-calendar-i](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0729-my-calendar-i) |
 | [1396-design-underground-system](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1396-design-underground-system) |
 | [1603-design-parking-system](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1603-design-parking-system) |
 ## Counting
 |  |
 | ------- |
 | [1603-design-parking-system](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1603-design-parking-system) |
+## Binary Search
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0729-my-calendar-i) |
+## Segment Tree
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0729-my-calendar-i) |
+## Ordered Set
+|  |
+| ------- |
+| [0729-my-calendar-i](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0729-my-calendar-i) |
 <!---LeetCode Topics End-->
