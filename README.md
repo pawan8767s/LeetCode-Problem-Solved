@@ -65,9 +65,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0054-spiral-matrix) |
 | [0867-transpose-matrix](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0867-transpose-matrix) |
+| [1603-design-parking-system](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1603-design-parking-system) |
 ## String
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0344-reverse-string) |
+## Design
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1603-design-parking-system) |
+## Counting
+|  |
+| ------- |
+| [1603-design-parking-system](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1603-design-parking-system) |
 <!---LeetCode Topics End-->
