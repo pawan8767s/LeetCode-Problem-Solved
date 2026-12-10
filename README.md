@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0189-rotate-array) |
 ## Sorting
 |  |
@@ -60,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0867-transpose-matrix) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
