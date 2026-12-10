@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0001-two-sum) |
+| [1396-design-underground-system](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1396-design-underground-system) |
 ## Two Pointers
 |  |
 | ------- |
@@ -71,9 +72,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0125-valid-palindrome](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0344-reverse-string) |
+| [1396-design-underground-system](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1396-design-underground-system) |
 ## Design
 |  |
 | ------- |
+| [1396-design-underground-system](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1396-design-underground-system) |
 | [1603-design-parking-system](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1603-design-parking-system) |
 ## Counting
 |  |
