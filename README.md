@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0233-number-of-digit-one](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0233-number-of-digit-one) |
 ## Bit Manipulation
 |  |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [1480-running-sum-of-1d-array](https://github.com/pawan8767s/LeetCode-Problem-Solved/tree/master/1480-running-sum-of-1d-array) |
 ## Prefix Sum
 |  |
